@@ -11,9 +11,9 @@
     color: #fff;
   }
   &__wrapper {
-    margin: 106px auto 0 auto;
+    margin-top: 106px;
     display: flex;
-    justify-content: space-between;
-    width: 341px;
+    justify-content: center;
+    column-gap: 20px;
   }
 }
