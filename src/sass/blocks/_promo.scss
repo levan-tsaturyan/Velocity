@@ -1,0 +1,19 @@
+.promo {
+  background: url('/src/img/promo/promo_bg.jpg') center center / cover no-repeat;
+  padding: 195px 0 199px 0;
+  &__title {
+    font-weight: 400;
+    font-size: 59px;
+    line-height: 102%;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+  }
+  &__wrapper {
+    margin: 106px auto 0 auto;
+    display: flex;
+    justify-content: space-between;
+    width: 341px;
+  }
+}
